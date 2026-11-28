@@ -19,7 +19,25 @@
           "Engineer a precise prompt for this task.",
           "Turn these requirements into a self-contained execution brief.",
           "Review and improve this prompt without changing its intent."
-        ]
+        ],
+        "websiteURL": "https://lukenallenrepo.github.io/PromptMaster/",
+        "supportURL": "https://lukenallenrepo.github.io/PromptMaster/support.html",
+        "privacyPolicyURL": "https://lukenallenrepo.github.io/PromptMaster/privacy.html",
+        "termsOfServiceURL": "https://lukenallenrepo.github.io/PromptMaster/terms.html",
+        "logo": "assets/prompt-master-icon.png",
+        "composerIcon": "assets/prompt-master-icon.png"
+      },
+      "review": {
+        "prompts": [
+          "Engineer a precise prompt for a complex task while preserving every requirement and exclusion.",
+          "Turn this rough request into a self-contained execution brief with clear deliverables and acceptance criteria.",
+          "Review this prompt for ambiguity, missing constraints and unsupported assumptions without changing its intent."
+        ],
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Initial public release of Prompt Master 0.1.0. Includes request interpretation, requirement preservation, prompt architecture, ambiguity handling, execution-brief generation and delivery validation.",
+        "countries": []
       }
     }
   }
